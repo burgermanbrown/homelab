@@ -1,0 +1,2 @@
+Date: December 13, 2025
+Goal: Setup Plex server in a podman container
