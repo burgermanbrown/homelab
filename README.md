@@ -1,4 +1,5 @@
-#burgermanbrown's homelab
+# burgermanbrown's homelab
+
 I'll be using this as a KB for my homelab projects to mitigate headaches down the road.
 
 ## To Do:
